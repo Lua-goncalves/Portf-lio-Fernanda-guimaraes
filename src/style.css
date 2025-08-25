@@ -1,0 +1,194 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #000; /* textos principais em preto */
+  background-color: #fff; /* fundo principal branco */
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* .section {
+  padding: 10px 10%;
+} */
+
+/* ===== HOME ===== */
+.home {
+position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #8BBCE6;
+}
+
+.home h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-top: 15%;
+}
+
+.home h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: black
+}
+
+.home p {
+  max-width: 600px;
+  color: black
+}
+
+.home .linha-horizontal-direita {
+  position: absolute;
+  top: 10%;           /* altura da linha */
+  left: 75%;          /* centraliza horizontal */
+  transform: translateX(-50%);
+  width: 50%;        /* comprimento da linha */
+  height: 0.5px;        /* espessura */
+  background-color: black;
+  border-radius: 1px;
+}
+
+.home .linha-horizontal-esquerda {
+  position: absolute;
+  top: 18%;           /* altura da linha */
+  transform: translateX(-50%);
+  width: 50%;        /* comprimento da linha */
+  height: 0.5px;        /* espessura */
+  background-color: black;
+  border-radius: 1px;
+}
+
+.home .linha-vertical-direita {
+  position: absolute;
+  left: 8%;          /* posição horizontal da linha */
+  top: 59%;           /* centraliza vertical */
+  transform: translateY(-50%);
+  width: 0.5px;         /* espessura */
+  height: 81%;      /* comprimento da linha */
+  background-color: black;
+  border-radius: 1px;
+}
+
+.home .linha-vertical-esquerda {
+  position: absolute;
+  right: 8%;       /* posição horizontal da linha */
+  top: 55%;           /* centraliza vertical */
+  transform: translateY(-50%);
+  width: 0.5px;         /* espessura */
+  height: 89%;      /* comprimento da linha */
+  background-color: black;
+  border-radius: 1px;
+}
+
+/* ===== TÍTULOS DE SEÇÃO ===== */
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #000; /* título preto */
+  position: relative;
+  display: inline-block;
+}
+
+.section-title h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #6CA6CD; /* linha azul claro */
+  margin: 15px auto 0;
+}
+
+/* ===== SOBRE MIM ===== */
+.sobre-mim .row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.imagem-sobre-mim img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%; /* foto circular */
+  object-fit: cover;
+  border: 4px solid #6CA6CD; /* borda azul claro */
+}
+
+.informacoes-sobre-mim {
+  max-width: 500px;
+}
+
+.informacoes-sobre-mim h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.informacoes-sobre-mim p {
+  color: #555;
+}
+
+/* ===== HABILIDADES ===== */
+.lista-habilidades ul {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  list-style: none;
+  margin-top: 30px;
+}
+
+.lista-habilidades li {
+  padding: 12px 25px;
+  font-weight: 500;
+  color: #000;
+}
+
+
+/* ===== PROJETOS ===== */
+.projetos .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.projeto {
+  text-align: center;
+  transition: 0.3s;
+  background: #8BBCE6;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.projeto img {
+  width: 100%;
+  height: auto;
+  border: 2px solid #eee;
+  margin-bottom: 15px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.projeto img:hover {
+  transform: scale(1.02);
+  border-color: #6CA6CD; /* borda azul claro no hover */
+}
+
+.projeto h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.projeto p {
+  font-size: 0.95rem;
+  color: #555;
+}
